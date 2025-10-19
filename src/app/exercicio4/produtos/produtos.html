@@ -1,0 +1,8 @@
+<div class="produtos-container">
+  <h2>Lista de Produtos</h2>
+  <ul>
+    <li *ngFor="let p of produtos">{{ p }}</li>
+  </ul>
+
+  <button (click)="verDetalhes()">Ver Detalhes</button>
+</div>
